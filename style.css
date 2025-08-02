@@ -1,0 +1,394 @@
+/* Main Container */
+.container {
+  display: flex;
+  gap: 2em;
+  padding: 2em;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Avatar Display Area */
+.avatar-display {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2em;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.avatar-preview {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Avatar Head */
+.avatar-head {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: #ffdbac;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  z-index: 2;
+}
+
+/* Face Features */
+.face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.eyes {
+  position: absolute;
+  top: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+
+.eye {
+  width: 12px;
+  height: 12px;
+  background: #333;
+  border-radius: 50%;
+}
+
+.nose {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 15px;
+  background: #ffb3b3;
+  border-radius: 50%;
+}
+
+.mouth {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 8px;
+  background: #ff6b6b;
+  border-radius: 0 0 20px 20px;
+}
+
+/* Hair Styles */
+.hair {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 80px;
+  background: #8b4513;
+  border-radius: 70px 70px 0 0;
+  z-index: 1;
+}
+
+/* Avatar Body */
+.avatar-body {
+  width: 100px;
+  height: 150px;
+  background: #4a90e2;
+  border-radius: 50px 50px 0 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* Accessories */
+.accessories {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.glasses {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 20px;
+  border: 3px solid #333;
+  border-radius: 50%;
+  display: none;
+}
+
+.hat {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 40px;
+  background: #ff6b6b;
+  border-radius: 40px 40px 0 0;
+  display: none;
+}
+
+/* Control Panel */
+.control-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.parts {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 100%;
+}
+
+.body1,
+.body2,
+.body3,
+.body4 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+  gap: 1em;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.5em;
+  padding: 1em 1.5em;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+}
+
+/* Icon styling for consistent alignment */
+.body1 i,
+.body2 i,
+.body3 i,
+.body4 i {
+  width: 1.5em;
+  height: 1.5em;
+  flex-shrink: 0;
+  color: #495057;
+}
+
+/* Text styling */
+.body1 span,
+.body2 span,
+.body3 span,
+.body4 span {
+  flex: 1;
+  text-align: left;
+  color: #212529;
+}
+
+/* Hover effects */
+.body1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.body2:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #f3e5f5;
+  border-color: #9c27b0;
+}
+
+.body3:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #e8f5e8;
+  border-color: #4caf50;
+}
+
+.body4:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #fff3e0;
+  border-color: #ff9800;
+}
+
+/* Options Panel */
+.options-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 1em;
+  padding: 1.5em;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  min-height: 200px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+}
+
+.option-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+  padding: 1em;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 0.5em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.option-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #4a90e2;
+}
+
+.option-item.selected {
+  border-color: #4a90e2;
+  background: rgba(74, 144, 226, 0.1);
+}
+
+.option-preview {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+}
+
+/* Body Type Previews */
+.body-slim {
+  background: linear-gradient(45deg, #4a90e2, #357abd);
+  clip-path: polygon(30% 0%, 70% 0%, 70% 100%, 30% 100%);
+}
+
+.body-average {
+  background: linear-gradient(45deg, #4a90e2, #357abd);
+  clip-path: polygon(25% 0%, 75% 0%, 75% 100%, 25% 100%);
+}
+
+.body-curvy {
+  background: linear-gradient(45deg, #4a90e2, #357abd);
+  clip-path: polygon(20% 0%, 80% 0%, 80% 100%, 20% 100%);
+}
+
+.body-athletic {
+  background: linear-gradient(45deg, #4a90e2, #357abd);
+  clip-path: polygon(35% 0%, 65% 0%, 65% 100%, 35% 100%);
+}
+
+/* Skin Tone Previews */
+.skin-light {
+  background: #ffdbac;
+}
+
+.skin-medium {
+  background: #f1c27d;
+}
+
+.skin-dark {
+  background: #8d5524;
+}
+
+.skin-olive {
+  background: #d2b48c;
+}
+
+/* Hair Style Previews */
+.hair-short {
+  background: #8b4513;
+  clip-path: polygon(20% 0%, 80% 0%, 80% 60%, 20% 60%);
+}
+
+.hair-long {
+  background: #8b4513;
+  clip-path: polygon(10% 0%, 90% 0%, 90% 100%, 10% 100%);
+}
+
+.hair-curly {
+  background: #8b4513;
+  clip-path: polygon(15% 0%, 85% 0%, 85% 80%, 15% 80%);
+}
+
+.hair-wavy {
+  background: #8b4513;
+  clip-path: polygon(25% 0%, 75% 0%, 75% 70%, 25% 70%);
+}
+
+/* Accessory Previews */
+.accessory-glasses {
+  background: #333;
+  position: relative;
+}
+
+.accessory-glasses::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #333;
+  border-radius: 50%;
+}
+
+.accessory-glasses::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #333;
+  border-radius: 50%;
+}
+
+.accessory-hat {
+  background: #ff6b6b;
+  clip-path: polygon(20% 0%, 80% 0%, 80% 60%, 20% 60%);
+}
+
+.accessory-none {
+  background: transparent;
+  border: 2px dashed #ccc;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 1em;
+  }
+  
+  .avatar-preview {
+    width: 250px;
+    height: 350px;
+  }
+  
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+}
